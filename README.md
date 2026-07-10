@@ -1,60 +1,41 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=220&section=header&text=Momina%20Banu&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Software%20Engineering%20|%20Full-Stack%20%2B%20AI%20Developer&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:a855f7&height=230&section=header&text=Momina%20Banu&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Software%20Engineering%20%7C%20AI%20%2F%20ML%20%7C%20Full-Stack%20Development&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Building+full-stack+%2B+AI-powered+apps;Python+%7C+React+%7C+FastAPI+%7C+PostgreSQL;Working+with+the+Claude+API;Open+to+Software+Engineering+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Engineering+full-stack+%2B+agentic+AI+systems;Python+%7C+React+%7C+FastAPI+%7C+PostgreSQL;Building+with+the+Claude+API;Open+to+Software+Engineering+%26+AI%2FML+roles" alt="Typing SVG" />
 </a>
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black)
+![Academic](https://img.shields.io/badge/CMR%20University-B.Tech%20IT%20%7C%20CGPA%208.8-6366f1?style=flat-square&logo=googlescholar&logoColor=white)
+![Location](https://img.shields.io/badge/Location-Bangalore%2C%20India-8b5cf6?style=flat-square&logo=googlemaps&logoColor=white)
 
-![Profile Views](https://komarev.com/ghpvc/?username=mominabanu9741-source&color=7dd3fc&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/mominabanu9741-source?color=7dd3fc&style=flat-square&label=Followers)
+<a href="https://momina-banu-portfolio.lovable.app"><img src="https://img.shields.io/badge/Portfolio-a855f7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/momina-banu-b-tech-it-387534311"><img src="https://img.shields.io/badge/LinkedIn-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:mominabanu9741@gmail.com"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/mominabanu9741-source"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+![Profile Views](https://komarev.com/ghpvc/?username=mominabanu9741-source&color=8b5cf6&style=flat-square&label=Profile+Views)
+![Followers](https://img.shields.io/github/followers/mominabanu9741-source?color=8b5cf6&style=flat-square&label=Followers)
+![Stars](https://img.shields.io/github/stars/mominabanu9741-source?color=8b5cf6&style=flat-square&label=Stars)
 
 </div>
 
 ---
 
-### 👩‍💻 Who I Am
+### About
 
-```ts
-const momina = {
-  title: "Software Engineering | Full-Stack & AI Developer",
-  stack: {
-    languages: ["Python", "Java", "JavaScript", "HTML", "CSS"],
-    frontend: ["React"],
-    backend: ["FastAPI"],
-    database: ["PostgreSQL"],
-    ai: ["Claude API"],
-  },
-  launchedProjects: ["credit-risk-analysis"],
-  status: "Building full-stack + AI projects while prepping for placements",
-  openTo: ["Software Engineering roles", "Data Analyst roles", "AI/ML Engineering roles"],
-};
-```
+I'm a B.Tech Information Technology undergraduate at CMR University, Bangalore (CGPA 8.8, expected 2027), engineering full-stack applications and agentic AI systems. My work centers on combining product-grade software engineering with applied AI/ML — from building LLM-powered tools with native tool-calling and vector memory, to running end-to-end data analysis for financial risk modeling.
+
+I care about writing systems that are architecturally sound — clean API design, proper auth flows, and data models that scale — not just prototypes that work once. Currently deepening my AI/ML foundations through applied simulations and hackathons while preparing for software engineering and data/AI roles.
+
+**Open To:**
+- Software Engineering roles (full-stack)
+- Data Analyst / AI-ML Engineering roles
+- Internships and collaborative open-source work
 
 ---
 
-### 🚀 Featured Projects
-
-#### 📊 Credit Risk Analysis
-
-A credit risk analysis project exploring loan default risk, built as part of a Goldman Sachs Data Analyst internship application.
-
-<a href="https://github.com/mominabanu9741-source/credit-risk-analysis">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mominabanu9741-source&repo=credit-risk-analysis&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9" />
-</a>
-
-| Layer | Technology |
-|---|---|
-| Language | Python |
-| Analysis | Data cleaning, EDA, risk modeling |
-
-🔗 [Code](https://github.com/mominabanu9741-source/credit-risk-analysis)
-
----
-
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Languages**
 
@@ -64,53 +45,182 @@ A credit risk analysis project exploring loan default risk, built as part of a G
 
 ![Skills](https://skillicons.dev/icons?i=react)
 
-**Backend**
+**Backend & Databases**
 
-![Skills](https://skillicons.dev/icons?i=fastapi)
+![Skills](https://skillicons.dev/icons?i=fastapi,postgres)
 
-**Database**
+**Cloud, DevOps & Tooling**
 
-![Skills](https://skillicons.dev/icons?i=postgres)
-
-**AI**
-
-![Claude API](https://img.shields.io/badge/Claude%20API-7dd3fc?style=for-the-badge&logo=anthropic&logoColor=black)
+![Skills](https://skillicons.dev/icons?i=git,github,vscode)
 
 ---
 
-### 📈 GitHub Stats
+### AI / ML Expertise
+
+| Domain | Proficiency | Details |
+|---|---|---|
+| Agentic AI Systems | Applied | Built an agentic chatbot with native tool-calling and vector memory using the Claude API |
+| LLM Integration | Applied | FastAPI backends wired to Claude API for reasoning, tool-calling, and context-aware responses |
+| Data Analysis & EDA | Applied | Exploratory data analysis and risk modeling on financial/customer datasets |
+| Predictive Modeling | Developing | Designed predictive modeling plans for customer delinquency prediction |
+| Applied ML Fundamentals | Developing | Structured learning through Kaggle's 5-Day AI course |
+
+---
+
+### Featured Projects
+
+<details>
+<summary><b>🧠 Aura Mentor — Agentic AI Career & Emotional Support Chatbot</b></summary>
+<br>
+
+An agentic AI chatbot combining emotional support and career guidance, built with native tool-calling and persistent vector memory for context-aware conversations.
+
+| Aspect | Details |
+|---|---|
+| Stack | React, FastAPI, Claude API, PostgreSQL, Vector Memory |
+| Scale | Single-user agentic assistant with persistent memory across sessions |
+| Performance | Tool-calling architecture for low-latency, context-aware responses |
+| Security | Backend-mediated API access; no client-side key exposure |
+| Impact | Flagship portfolio project demonstrating full-stack + applied LLM engineering |
+| Repository | In development — not yet published |
+
+</details>
+
+<details>
+<summary><b>📊 Credit Risk Analysis</b></summary>
+<br>
+
+A credit risk analysis project examining loan default risk, built for a Goldman Sachs Data Analyst internship application.
+
+| Aspect | Details |
+|---|---|
+| Stack | Python, Pandas, Data Visualization |
+| Scale | Full pipeline: data cleaning → EDA → risk analysis |
+| Performance | Structured, reproducible analysis workflow |
+| Security | N/A — static analysis project |
+| Impact | Applied for a real internship application; documented in a polished README |
+| Repository | [github.com/mominabanu9741-source/credit-risk-analysis](https://github.com/mominabanu9741-source/credit-risk-analysis) |
+
+</details>
+
+---
+
+### Experience
+
+**AI Job Simulation — Financial Services**
+*Tata iQ (via Forage)*
+
+Completed a job simulation modeling real-world financial services AI workflows on a customer delinquency dataset.
+
+- Performed exploratory data analysis (EDA) and produced structured reports
+- Designed a predictive modeling plan for customer delinquency prediction
+- Worked with financial/customer risk data end-to-end
+
+`Python` `EDA` `Predictive Modeling` `Financial Data`
+
+<br>
+
+**Data Analytics Job Simulation**
+*Deloitte (via Forage)*
+
+Completed a job simulation replicating Deloitte's data analytics workflows.
+
+- Applied structured analytical thinking to business-style datasets
+- Practiced translating data findings into decision-ready insights
+
+`Data Analytics` `Business Insights`
+
+---
+
+### Achievements
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mominabanu9741-source&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mominabanu9741-source&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9" height="165"/>
+| Recognition | Details |
+|---|---|
+| Smart India Hackathon (SIH) | Actively participated, building solutions under national hackathon constraints |
+| Student Coordinator | Coordinated a "Built with AI"-style event, supporting organization and participant engagement |
 
-<img src="https://streak-stats.demolab.com?user=mominabanu9741-source&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" />
-
-</div>
-
-### 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=mominabanu9741-source&theme=nord&no-frame=true&no-bg=true&row=1&column=6" />
-</div>
-
-### 📅 Activity Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mominabanu9741-source&theme=react-dark&hide_border=true&color=7dd3fc&line=7dd3fc&point=ffffff" width="100%"/>
 </div>
 
 ---
 
-### 🔗 Connect With Me
+### Certifications
+
+**Kaggle**
+
+![Kaggle](https://img.shields.io/badge/Kaggle-5--Day%20AI%20Course-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+
+**Other**
+
+![Certification](https://img.shields.io/badge/Skills%20for%20Future-Certified-8b5cf6?style=for-the-badge&logo=googlescholar&logoColor=white)
+
+---
+
+### GitHub Analytics
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/momina-banu-b-tech-it-387534311)
-[![Email](https://img.shields.io/badge/Email-7dd3fc?style=for-the-badge&logo=gmail&logoColor=black)](mailto:mominabanu9741@gmail.com)
+<img src="https://github-readme-stats.vercel.app/api?username=mominabanu9741-source&show_icons=true&theme=radical&border_color=8b5cf6&title_color=a855f7&icon_color=8b5cf6&text_color=c9d1d9&bg_color=13111c" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mominabanu9741-source&layout=compact&theme=radical&border_color=8b5cf6&title_color=a855f7&text_color=c9d1d9&bg_color=13111c" height="165"/>
+
+<img src="https://streak-stats.demolab.com?user=mominabanu9741-source&theme=radical&border=8b5cf6&ring=8b5cf6&fire=a855f7&currStreakLabel=a855f7&background=13111c" />
+
+</div>
+
+### GitHub Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=mominabanu9741-source&theme=radical&no-frame=true&no-bg=true&row=1&column=6" />
+</div>
+
+### Contribution Activity
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mominabanu9741-source&theme=react-dark&hide_border=true&bg_color=13111c&color=8b5cf6&line=a855f7&point=ffffff" width="100%"/>
+</div>
+
+### Contribution Snake
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/mominabanu9741-source/mominabanu9741-source/output/github-contribution-grid-snake.svg" width="100%"/>
+</div>
+
+---
+
+### Current Focus
+
+```yaml
+current_focus:
+  learning:
+    - Advanced ML fundamentals
+    - System design for agentic AI applications
+  building:
+    - Aura Mentor (agentic AI chatbot)
+    - Enterprise-grade full-stack projects for placement portfolio
+  exploring:
+    - RAG and vector memory architectures
+    - Production-grade LLM tool-calling patterns
+  open_to:
+    - Software Engineering roles
+    - Data Analyst / AI-ML Engineering roles
+```
+
+---
+
+### Connect
+
+<div align="center">
+
+[![Gmail](https://img.shields.io/badge/Gmail-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mominabanu9741@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6366f1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/momina-banu-b-tech-it-387534311)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mominabanu9741-source)
+[![Portfolio](https://img.shields.io/badge/Portfolio-a855f7?style=for-the-badge&logo=vercel&logoColor=white)](https://momina-banu-portfolio.lovable.app)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:7dd3fc&height=120&section=footer" width="100%"/>
+<div align="center">
+<i>"Building systems that think, and code that lasts."</i>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:8b5cf6,100:6366f1&height=120&section=footer" width="100%"/>
